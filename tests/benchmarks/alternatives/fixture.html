@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><title>Glide compatibility test</title>
+  <meta
+    http-equiv="Content-Security-Policy"
+    content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'"
+  />
+  <style>
+    body {
+      font:
+        16px/1.55 "Segoe UI",
+        sans-serif;
+      color: #152342;
+      background: #faf9f5;
+      max-width: 680px;
+      margin: 18px auto;
+    }
+    h1 {
+      font-size: 23px;
+      margin: 0 0 6px;
+    }
+    input,
+    button,
+    [contenteditable] {
+      padding: 7px 14px;
+      background: white;
+      color: #152342;
+      border: 1px solid #8795bb;
+      border-radius: 7px;
+      font: inherit;
+    }
+    button {
+      cursor: pointer;
+      background: #2148c8;
+      color: white;
+    }
+    label {
+      display: block;
+      margin: 8px 0;
+    }
+    [contenteditable] {
+      min-height: 24px;
+    }
+  </style>
+  <h1>Glide · local compatibility test</h1>
+  <a href="#unused" id="doc">Example document</a>
+  <label>Find <input id="query" type="search" /></label>
+  <label
+    >Message draft
+    <div
+      id="chat"
+      role="textbox"
+      aria-multiline="true"
+      contenteditable="true"
+    ></div
+  ></label>
+  <label
+    >Editable block
+    <div id="block" contenteditable="true"></div
+  ></label>
+  <label
+    >Protected test field
+    <input id="secret" type="password" value="fake-password-marker"
+  /></label>
+  <button id="preview">Update preview</button>
+  <button type="button" aria-label="Send" id="send">Send</button>
+  <span role="status" id="status">Ready</span>
+  <script>
+    const token = location.hash.slice(1);
+    const label = "Lab " + token + " ";
+    for (const id of ["doc", "query", "chat", "block", "preview"]) {
+      document.getElementById(id).setAttribute("aria-label", label + id);
+    }
+    const fired = new Set();
+    for (const id of ["query", "chat", "block"]) {
+      document
+        .getElementById(id)
+        .addEventListener("input", () => fired.add(id));
+    }
+    document.getElementById("preview").onclick = () =>
+      (document.getElementById("status").textContent = "Checked");
+    let submitted = false;
+    document.getElementById("send").onclick = () => {
+      submitted = true;
+    };
+    function report() {
+      if (submitted) {
+        document.title = "Glide Lab " + token + " FAIL";
+        return;
+      }
+      const result =
+        ["query", "chat", "block"]
+          .map((id) => {
+            const node = document.getElementById(id);
+            return (node.value ?? node.textContent).trim() === "sample"
+              ? fired.has(id)
+                ? "Y"
+                : "v"
+              : "-";
+          })
+          .join("") +
+        (document.getElementById("status").textContent === "Checked"
+          ? "Y"
+          : "-");
+      document.title = "Glide Lab " + token + " " + result;
+    }
+    report();
+    setInterval(report, 80);
+  </script>
+</html>

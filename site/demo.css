@@ -1,0 +1,223 @@
+#demo {
+  container-type: inline-size;
+  width: 100%;
+  min-width: 0;
+  scroll-margin-block-start: 7rem;
+  color: var(--ink, #122042);
+}
+
+#demo .gd-scene {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  aspect-ratio: 540 / 430;
+  border-radius: 4cqw;
+  background: #95caff;
+  text-align: left;
+  letter-spacing: normal;
+  font-family: var(--sans, "Segoe UI", sans-serif);
+  line-height: 1.2;
+}
+
+#demo .gd-landscape {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+#demo .gd-editor {
+  position: absolute;
+  inset: 15% 21% 33% 13%;
+  display: grid;
+  grid-template-rows: 16% 13% 1fr 12%;
+  overflow: hidden;
+  background: #fff;
+  border-radius: 1.75cqw;
+  box-shadow: 0 4cqw 7cqw -2cqw #00175866, 0 .4cqw 1.2cqw #002e9226, 0 0 0 1px #2240752e;
+  font: 500 2.3cqw/1 "Segoe UI Variable", "Segoe UI", sans-serif;
+  user-select: none;
+}
+
+#demo .gd-title,
+#demo .gd-menu,
+#demo .gd-ruler {
+  display: flex;
+  align-items: center;
+  padding-inline: 2.6cqw;
+}
+
+#demo .gd-title {
+  background: #e8eef7;
+  gap: 1.4cqw;
+  border-bottom: 1px solid #dfe4ed;
+}
+
+#demo .gd-title svg { width: 3.25cqw }
+#demo .gd-title .gd-window-controls { width: 14cqw; margin-left: auto }
+#demo .gd-menu { gap: 3.6cqw; font-size: 2.17cqw; border-bottom: 1px solid #e6e8ec }
+#demo .gd-menu svg { width: 2.65cqw; margin-left: auto }
+
+#demo .gd-note {
+  position: relative;
+  padding: 2.5cqw 3.45cqw;
+  font: 400 2.86cqw/1.44 var(--mono, Consolas, monospace);
+  letter-spacing: -.015em;
+}
+
+#demo .gd-note span {
+  display: block;
+  width: fit-content;
+}
+
+#demo .gd-note span:first-child { margin-bottom: 1.35cqw }
+#demo .gd-note::before {
+  content: "";
+  position: absolute;
+  inset: .65cqw;
+  border: max(1px,.32cqw) dashed var(--blue, #244ff5);
+  border-radius: .6cqw;
+  opacity: 0;
+  transition: opacity .18s ease;
+}
+
+#demo[data-step="1"] .gd-note::before { opacity: 1 }
+#demo[data-step="2"] .gd-note::before { opacity: 1; border-style: solid }
+#demo[data-step="2"] .gd-note span { background: #ccddff }
+#demo .gd-note .gd-addition { visibility: hidden }
+#demo[data-step="3"] .gd-note .gd-addition {
+  visibility: visible;
+  background: #d8faea;
+  color: #02503c;
+  animation: gd-reveal .35s cubic-bezier(.19,1,.22,1);
+}
+
+#demo .gd-note span:last-child::after {
+  content: "";
+  border-right: .3cqw solid var(--blue, #244ff5);
+  margin-left: .25em;
+}
+
+#demo .gd-ruler {
+  gap: 3cqw;
+  border-top: 1px solid #e6e8ed;
+  color: #57657b;
+  background: #f6f8fb;
+  font-size: 1.98cqw;
+}
+#demo .gd-ruler span:first-child { margin-right: auto }
+
+#demo .gd-pointer {
+  position: absolute;
+  top: 44%;
+  left: 68%;
+  width: 9cqw;
+  transform: translate3d(0,0,0);
+  transition: transform .65s cubic-bezier(.2,.82,.24,1);
+  pointer-events: none;
+}
+
+#demo[data-step="1"] .gd-pointer { transform: translate3d(-9cqw, 2cqw, 0) }
+#demo[data-step="2"] .gd-pointer { transform: translate3d(-14cqw, 4cqw, 0) scale(.87) }
+#demo[data-step="3"] .gd-pointer { transform: translate3d(-2cqw, 5cqw, 0) }
+#demo .gd-pointer svg {
+  width: 100%;
+  display: block;
+  filter: drop-shadow(0 .4cqw .75cqw #152c6752);
+}
+
+#demo .gd-pointer span {
+  position: absolute;
+  left: 65%;
+  top: 78%;
+  transform: rotate(-7deg);
+  padding: 1.1cqw 2.7cqw 1.25cqw;
+  border-radius: 5cqw;
+  background: var(--coral, #ff674d);
+  color: #111a32;
+  font-size: 2.8cqw;
+  font-weight: 700;
+  box-shadow: 0 .6cqw 1.5cqw #04235c26;
+  letter-spacing: -.025em;
+}
+
+#demo .gd-command {
+  appearance: none;
+  font: 550 3.13cqw/1.2 var(--sans, "Segoe UI", sans-serif);
+  letter-spacing: -.015em;
+  position: absolute;
+  top: 73.5%;
+  left: 9%;
+  width: 82%;
+  height: 14.4%;
+  padding: 0 1.75cqw 0 3.8cqw;
+  display: flex;
+  align-items: center;
+  gap: 2.6cqw;
+  border: 1px solid #ffffff38;
+  border-radius: 999px;
+  background: #111f40;
+  color: white;
+  white-space: nowrap;
+  box-shadow: 0 1.4cqw 3.5cqw #061e686b, inset 0 .2cqw .1cqw #ffffff24;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: transform .2s ease-out, background-color .2s ease-out;
+}
+
+#demo .gd-command::before {
+  content: "";
+  position: absolute;
+  inset: -1cqw 0;
+  min-height: 44px;
+}
+#demo .gd-command:focus-visible {
+  outline: 3px solid white;
+  outline-offset: 3px;
+}
+@media (hover:hover) {
+  #demo .gd-command:hover { transform: translateY(-.4cqw); background: #192e5b }
+}
+#demo .gd-command:active { transform: scale(.985) }
+#demo .gd-wing { width: 5.5cqw }
+#demo .gd-action {
+  display: grid;
+  place-items: center;
+  width: 8cqw;
+  aspect-ratio: 1;
+  margin-left: auto;
+  border-radius: 50%;
+  background: var(--blue, #244ff5);
+}
+#demo .gd-action svg { width: 4.3cqw }
+#demo .gd-action path { display: none }
+#demo[data-step="0"] .gd-play,
+#demo[data-step="1"] .gd-next,
+#demo[data-step="2"] .gd-next,
+#demo[data-step="3"] .gd-replay { display: block }
+#demo .gd-step {
+  position: absolute;
+  inset: 88.5% 2% 1.25%;
+  display: grid;
+  place-items: center;
+  font-size: max(11px, 2.35cqw);
+  color: white;
+  text-align: center;
+  text-wrap: balance;
+}
+
+@keyframes gd-reveal {
+  from { transform: translateY(.55em); opacity: .1 }
+}
+@container (max-width: 394px) {
+  #demo .gd-scene { aspect-ratio: 1.1 }
+  #demo .gd-editor { inset: 14% 16% 35% 9% }
+  #demo .gd-title, #demo .gd-menu { font-size: 2.85cqw }
+  #demo .gd-ruler { font-size: 2.33cqw }
+  #demo .gd-note { font-size: 3.44cqw }
+  #demo .gd-command { left: 5%; width: 90%; top: 71%; height: 15%; font-size: 3.6cqw }
+  #demo .gd-step { inset: 86% 3% 1% }
+}
+@media (prefers-reduced-motion: reduce) {
+  #demo .gd-scene *, #demo .gd-scene *::before { transition: none; animation: none }
+}

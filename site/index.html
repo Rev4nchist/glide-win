@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf9f5">
+  <title>Glide for Windows · Your desktop, in plain English</title>
+  <meta name="description" content="Learn how Glide turns a typed instruction into actions on Windows. Try a simulated desktop, explore the safety checks, and run your first offline benchmark.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 36'%3E%3Cpath fill='%23244ff5' d='M1 9.5 43 1 31 12.5 1 15zM5 19l22.5-2L18 26 5 25zM8 29l7 1-6 5z'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="demo.css">
+  <link rel="stylesheet" href="guide.css">
+  <script defer src="demo.js"></script>
+  <script defer src="guide.js"></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="site-bar">
+      <a class="site-brand" href="#top" aria-label="Glide for Windows home">
+        <svg width="41" height="34" viewBox="0 0 44 36" fill="currentColor" aria-hidden="true">
+          <path id="wing" d="M1 9.5 43 1 31 12.5 1 15zM5 19l22.5-2L18 26 5 25zM8 29l7 1-6 5z"/>
+        </svg>
+        Glide <span>for Windows</span>
+      </a>
+      <nav id="site-nav" aria-label="Main">
+        <a href="#demo">Demo</a>
+        <a href="#how-it-works">How it works</a>
+        <a href="#safety">Safety</a>
+      </nav>
+      <a href="#get-started" class="site-button site-start">
+        Get started
+        <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" aria-hidden="true">
+          <path d="M3 10h14m-6-6 6 6-6 6"/>
+        </svg>
+      </a>
+      <button class="site-menu" aria-label="Menu" aria-expanded="false" aria-controls="site-nav">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <path d="M3 8h18M3 16h18"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+  <main id="main">
+    <section class="site-hero" aria-labelledby="headline">
+      <div class="site-intro">
+        <p class="site-edition">
+          <svg width="20" height="17" viewBox="0 0 20 17" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="1" y="1" width="18" height="15" rx="3"/>
+            <path d="m5 5.5 3 3-3 3m5.5 0h4"/>
+          </svg>
+          Command-line preview
+        </p>
+        <h1 id="headline">Your desktop,<br>in <span>plain <span class="site-flourish">English.<svg viewBox="0 0 260 23" preserveAspectRatio="none" aria-hidden="true">
+          <path fill="currentColor" d="M2 16C73 1 183-5 256 12c5 2 4 5-2 4C171 4 80 11 5 22c-5 1-6-4-3-6Z"/>
+        </svg></span></span></h1>
+        <p class="site-lede">Tell Glide what you want to do. It reads the active window, finds the right controls, and clicks or types for you on Windows.</p>
+        <div class="site-actions">
+          <a href="#demo" class="site-button site-try">
+            <svg width="16" height="18" viewBox="0 0 16 18" fill="currentColor" aria-hidden="true">
+              <path d="M2 3a1.6 1.6 0 0 1 2.4-1.4l10 6a1.6 1.6 0 0 1 0 2.8l-10 6A1.6 1.6 0 0 1 2 15Z"/>
+            </svg>
+            Try the demo
+          </a>
+          <a class="site-more" href="#how-it-works">
+            How it works
+            <svg width="18" height="18" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M10 3v14m-6-6 6 6 6-6"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+      <div id="demo" tabindex="-1"></div>
+    </section>
+    <div id="guide"></div>
+    <noscript>
+      <div class="site-fallback">
+        <p>Enable JavaScript for the simulated desktop and step-by-step guide.</p>
+        <h2 id="how-it-works">How it works</h2>
+        <p>Glide uses Windows UI Automation to read the active window. A model can plan a series of actions. The Windows client checks each one before acting.</p>
+        <h2 id="safety">Safety</h2>
+        <p>Dry runs can send window text to your chosen model. The offline benchmark only uses sample data.</p>
+        <h2 id="get-started">Get started</h2>
+        <p>From the Rust workspace, run <code>cargo run -- --bench --frames --offline</code>.</p>
+      </div>
+    </noscript>
+  </main>
+  <footer class="site-footer">
+    <div class="site-bar">
+      <a class="site-brand" href="#top">
+        <svg width="35" height="29" viewBox="0 0 44 36" fill="currentColor" aria-hidden="true"><use href="#wing"/></svg>
+        Glide <span>for Windows</span>
+      </a>
+      <a class="site-upstream" href="https://github.com/kendrekaran/glide">
+        Original Glide on GitHub
+        <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M3 13 13 3M4 3h9v9"/>
+        </svg>
+      </a>
+      <a href="#top" class="site-more">Back to top
+        <svg width="16" height="16" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M10 17V3m-6 6 6-6 6 6"/>
+        </svg>
+      </a>
+    </div>
+  </footer>
+  <script>
+    (() => {
+      const toggle = document.querySelector('.site-menu');
+      const bar = toggle.closest('.site-bar');
+      function setOpen(open) {
+        bar.classList.toggle('is-open', open);
+        toggle.setAttribute('aria-expanded', String(open));
+      }
+      toggle.addEventListener('click', () => {
+        const open = !bar.classList.contains('is-open');
+        setOpen(open);
+        if (open) document.querySelector('#site-nav a').focus({preventScroll: true});
+      });
+      document.addEventListener('click', event => {
+        if (!toggle.contains(event.target)) setOpen(false);
+      });
+      bar.addEventListener('focusout', event => {
+        if (!bar.contains(event.relatedTarget)) setOpen(false);
+      });
+      document.addEventListener('keydown', event => {
+        if (event.key === 'Escape' && bar.classList.contains('is-open')) {
+          setOpen(false);
+          toggle.focus();
+        }
+      });
+      document.querySelector('.site-try').addEventListener('click', event => {
+        if (!window.startGlideDemo || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        window.startGlideDemo();
+        document.getElementById('demo').scrollIntoView({block: 'nearest'});
+      });
+    })();
+  </script>
+</body>
+</html>

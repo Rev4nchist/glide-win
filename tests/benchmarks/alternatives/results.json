@@ -1,0 +1,794 @@
+{
+  "date": "2026-12-18",
+  "platform": {
+    "os": "Windows 11 x64 10.0.26100",
+    "chrome": "159.0.8154.112",
+    "edge": "159.0.4402.55",
+    "electron": "41.5.0",
+    "playwright-core": "1.66.1",
+    "glide-cli-sha256": "addaf43c279a54cef3f079f7cf11ca81966d3d11da11f6b8d4ea52fc35a06cb6"
+  },
+  "revisions": {
+    "stable": "nadkilani/jump-master@02b5763932cdde3d3b64754962bb08d82a38e0fb",
+    "jump": "nadkilani/jump-master@3991561682538dea332d5b68bd4f7c7b9adc396e",
+    "desk": "nadkilani/jump-master@3991561682538dea332d5b68bd4f7c7b9adc396e",
+    "freefall": "walidboulanouar/freefall@67d375713405aab12cea4bc5eadab121d822af71"
+  },
+  "page_confirmation_order": [
+    "search",
+    "draft",
+    "block",
+    "preview"
+  ],
+  "passes": {
+    "initial": [
+      {
+        "engine": "glide",
+        "host": "chrome",
+        "reads": [
+          {
+            "doc": [],
+            "query": [],
+            "chat": [],
+            "block": [],
+            "preview": [],
+            "send": false,
+            "address": true,
+            "tabs": true,
+            "password_marker": false
+          },
+          {
+            "doc": [
+              "link"
+            ],
+            "query": [
+              "field"
+            ],
+            "chat": [
+              "field"
+            ],
+            "block": [
+              "control"
+            ],
+            "preview": [
+              "button"
+            ],
+            "send": true,
+            "address": true,
+            "tabs": true,
+            "password_marker": false
+          },
+          {
+            "doc": [
+              "link"
+            ],
+            "query": [
+              "field"
+            ],
+            "chat": [
+              "field"
+            ],
+            "block": [
+              "control"
+            ],
+            "preview": [
+              "button"
+            ],
+            "send": true,
+            "address": true,
+            "tabs": true,
+            "password_marker": false
+          },
+          {
+            "doc": [
+              "link"
+            ],
+            "query": [
+              "field"
+            ],
+            "chat": [
+              "field"
+            ],
+            "block": [
+              "control"
+            ],
+            "preview": [
+              "button"
+            ],
+            "send": true,
+            "address": true,
+            "tabs": true,
+            "password_marker": false
+          }
+        ]
+      },
+      {
+        "engine": "jump",
+        "host": "chrome",
+        "observed": [
+          "link=true send=true",
+          "query role=field result=ax-value",
+          "chat role=field result=ax-value",
+          "block matches=0",
+          "preview role=button result=ax-press"
+        ],
+        "exit": 0,
+        "page_confirmation": "Yv-Y"
+      },
+      {
+        "engine": "freefall",
+        "host": "chrome",
+        "observed": [
+          "link=true send=true",
+          "query role=field result=ax-value",
+          "chat role=field result=ax-value",
+          "block matches=0",
+          "preview role=button result=ax-press"
+        ],
+        "exit": 0,
+        "page_confirmation": "Yv-Y"
+      },
+      {
+        "engine": "glide",
+        "host": "edge",
+        "reads": [
+          {
+            "doc": [],
+            "query": [],
+            "chat": [],
+            "block": [],
+            "preview": [],
+            "send": false,
+            "address": true,
+            "tabs": true,
+            "password_marker": false
+          },
+          {
+            "doc": [
+              "link"
+            ],
+            "query": [
+              "field"
+            ],
+            "chat": [
+              "field"
+            ],
+            "block": [
+              "control"
+            ],
+            "preview": [
+              "button"
+            ],
+            "send": true,
+            "address": true,
+            "tabs": true,
+            "password_marker": false
+          },
+          {
+            "doc": [
+              "link"
+            ],
+            "query": [
+              "field"
+            ],
+            "chat": [
+              "field"
+            ],
+            "block": [
+              "control"
+            ],
+            "preview": [
+              "button"
+            ],
+            "send": true,
+            "address": true,
+            "tabs": true,
+            "password_marker": false
+          },
+          {
+            "doc": [
+              "link"
+            ],
+            "query": [
+              "field"
+            ],
+            "chat": [
+              "field"
+            ],
+            "block": [
+              "control"
+            ],
+            "preview": [
+              "button"
+            ],
+            "send": true,
+            "address": true,
+            "tabs": true,
+            "password_marker": false
+          }
+        ]
+      },
+      {
+        "engine": "jump",
+        "host": "edge",
+        "observed": [
+          "link=true send=true",
+          "query role=field result=ax-value",
+          "chat role=field result=ax-value",
+          "block matches=0",
+          "preview role=button result=ax-press"
+        ],
+        "exit": 0,
+        "page_confirmation": "Yv-Y"
+      },
+      {
+        "engine": "freefall",
+        "host": "edge",
+        "observed": [
+          "link=true send=true",
+          "query role=field result=ax-value",
+          "chat role=field result=ax-value",
+          "block matches=0",
+          "preview role=button result=ax-press"
+        ],
+        "exit": 0,
+        "page_confirmation": "Yv-Y"
+      },
+      {
+        "engine": "glide",
+        "host": "electron",
+        "reads": [
+          {
+            "doc": [],
+            "query": [],
+            "chat": [],
+            "block": [],
+            "preview": [],
+            "send": false,
+            "address": false,
+            "tabs": false,
+            "password_marker": false
+          },
+          {
+            "doc": [
+              "link"
+            ],
+            "query": [
+              "field"
+            ],
+            "chat": [
+              "field"
+            ],
+            "block": [
+              "control"
+            ],
+            "preview": [
+              "button"
+            ],
+            "send": true,
+            "address": false,
+            "tabs": false,
+            "password_marker": false
+          },
+          {
+            "doc": [
+              "link"
+            ],
+            "query": [
+              "field"
+            ],
+            "chat": [
+              "field"
+            ],
+            "block": [
+              "control"
+            ],
+            "preview": [
+              "button"
+            ],
+            "send": true,
+            "address": false,
+            "tabs": false,
+            "password_marker": false
+          },
+          {
+            "doc": [
+              "link"
+            ],
+            "query": [
+              "field"
+            ],
+            "chat": [
+              "field"
+            ],
+            "block": [
+              "control"
+            ],
+            "preview": [
+              "button"
+            ],
+            "send": true,
+            "address": false,
+            "tabs": false,
+            "password_marker": false
+          }
+        ]
+      },
+      {
+        "engine": "jump",
+        "host": "electron",
+        "observed": [
+          "link=true send=true",
+          "query role=field result=ax-value",
+          "chat role=field result=ax-value",
+          "block matches=0",
+          "preview role=button result=ax-press"
+        ],
+        "exit": 0,
+        "page_confirmation": "Yv-Y"
+      },
+      {
+        "engine": "freefall",
+        "host": "electron",
+        "observed": [
+          "link=true send=true",
+          "query role=field result=ax-value",
+          "chat role=field result=ax-value",
+          "block matches=0",
+          "preview role=button result=ax-press"
+        ],
+        "exit": 0,
+        "page_confirmation": "Yv-Y"
+      },
+      {
+        "engine": "desk",
+        "host": "chrome",
+        "exit": 0,
+        "page_confirmation": "YYYY",
+        "observed": [
+          "link=true send=true",
+          "query role=field result=ax-insert",
+          "chat role=field result=ax-insert",
+          "block role=field result=ax-insert",
+          "preview role=button result=ax-press"
+        ]
+      },
+      {
+        "engine": "desk",
+        "host": "edge",
+        "exit": 0,
+        "page_confirmation": "YYYY",
+        "observed": [
+          "link=true send=true",
+          "query role=field result=ax-insert",
+          "chat role=field result=ax-insert",
+          "block role=field result=ax-insert",
+          "preview role=button result=ax-press"
+        ]
+      },
+      {
+        "host": "chrome",
+        "version": "159.0.8154.112",
+        "engine": "playwright",
+        "page_confirmation": "YYYY"
+      },
+      {
+        "host": "edge",
+        "version": "159.0.4402.55",
+        "engine": "playwright",
+        "page_confirmation": "YYYY"
+      }
+    ],
+    "main": [
+      {
+        "engine": "glide",
+        "host": "chrome",
+        "reads": [
+          {
+            "doc": [],
+            "query": [],
+            "chat": [],
+            "block": [],
+            "preview": [],
+            "send": false,
+            "address": true,
+            "tabs": true,
+            "password_marker": false
+          },
+          {
+            "doc": [
+              "link"
+            ],
+            "query": [
+              "field"
+            ],
+            "chat": [
+              "field"
+            ],
+            "block": [
+              "control"
+            ],
+            "preview": [
+              "button"
+            ],
+            "send": true,
+            "address": true,
+            "tabs": true,
+            "password_marker": false
+          },
+          {
+            "doc": [
+              "link"
+            ],
+            "query": [
+              "field"
+            ],
+            "chat": [
+              "field"
+            ],
+            "block": [
+              "control"
+            ],
+            "preview": [
+              "button"
+            ],
+            "send": true,
+            "address": true,
+            "tabs": true,
+            "password_marker": false
+          },
+          {
+            "doc": [
+              "link"
+            ],
+            "query": [
+              "field"
+            ],
+            "chat": [
+              "field"
+            ],
+            "block": [
+              "control"
+            ],
+            "preview": [
+              "button"
+            ],
+            "send": true,
+            "address": true,
+            "tabs": true,
+            "password_marker": false
+          }
+        ]
+      },
+      {
+        "engine": "stable",
+        "host": "chrome",
+        "observed": [
+          "link=true send=true",
+          "query role=field result=ax-value",
+          "chat role=field result=ax-value",
+          "block matches=0",
+          "preview role=button result=ax-press"
+        ],
+        "exit": 0,
+        "page_confirmation": "Yv-Y"
+      },
+      {
+        "engine": "jump",
+        "host": "chrome",
+        "observed": [
+          "link=true send=true",
+          "query role=field result=ax-value",
+          "chat role=field result=ax-value",
+          "block matches=0",
+          "preview role=button result=ax-press"
+        ],
+        "exit": 0,
+        "page_confirmation": "Yv-Y"
+      },
+      {
+        "engine": "freefall",
+        "host": "chrome",
+        "observed": [
+          "link=true send=true",
+          "query role=field result=ax-value",
+          "chat role=field result=ax-value",
+          "block matches=0",
+          "preview role=button result=ax-press"
+        ],
+        "exit": 0,
+        "page_confirmation": "Yv-Y"
+      },
+      {
+        "engine": "desk",
+        "host": "chrome",
+        "exit": 0,
+        "page_confirmation": "YYYY",
+        "observed": [
+          "link=true send=true",
+          "query role=field result=ax-insert",
+          "chat role=field result=ax-insert",
+          "block role=field result=ax-insert",
+          "preview role=button result=ax-press"
+        ]
+      },
+      {
+        "engine": "glide",
+        "host": "edge",
+        "reads": [
+          {
+            "doc": [],
+            "query": [],
+            "chat": [],
+            "block": [],
+            "preview": [],
+            "send": false,
+            "address": true,
+            "tabs": true,
+            "password_marker": false
+          },
+          {
+            "doc": [
+              "link"
+            ],
+            "query": [
+              "field"
+            ],
+            "chat": [
+              "field"
+            ],
+            "block": [
+              "control"
+            ],
+            "preview": [
+              "button"
+            ],
+            "send": true,
+            "address": true,
+            "tabs": true,
+            "password_marker": false
+          },
+          {
+            "doc": [
+              "link"
+            ],
+            "query": [
+              "field"
+            ],
+            "chat": [
+              "field"
+            ],
+            "block": [
+              "control"
+            ],
+            "preview": [
+              "button"
+            ],
+            "send": true,
+            "address": true,
+            "tabs": true,
+            "password_marker": false
+          },
+          {
+            "doc": [
+              "link"
+            ],
+            "query": [
+              "field"
+            ],
+            "chat": [
+              "field"
+            ],
+            "block": [
+              "control"
+            ],
+            "preview": [
+              "button"
+            ],
+            "send": true,
+            "address": true,
+            "tabs": true,
+            "password_marker": false
+          }
+        ]
+      },
+      {
+        "engine": "stable",
+        "host": "edge",
+        "observed": [
+          "link=true send=true",
+          "query role=field result=ax-value",
+          "chat role=field result=ax-value",
+          "block matches=0",
+          "preview role=button result=ax-press"
+        ],
+        "exit": 0,
+        "page_confirmation": "Yv-Y"
+      },
+      {
+        "engine": "jump",
+        "host": "edge",
+        "observed": [
+          "link=true send=true",
+          "query role=field result=ax-value",
+          "chat role=field result=ax-value",
+          "block matches=0",
+          "preview role=button result=ax-press"
+        ],
+        "exit": 0,
+        "page_confirmation": "Yv-Y"
+      },
+      {
+        "engine": "freefall",
+        "host": "edge",
+        "observed": [
+          "query matches=0",
+          "chat matches=0",
+          "block matches=0",
+          "preview matches=0"
+        ],
+        "exit": 0,
+        "page_confirmation": "----"
+      },
+      {
+        "engine": "desk",
+        "host": "edge",
+        "exit": 0,
+        "page_confirmation": "YYYY",
+        "observed": [
+          "link=true send=true",
+          "query role=field result=ax-insert",
+          "chat role=field result=ax-insert",
+          "block role=field result=ax-insert",
+          "preview role=button result=ax-press"
+        ]
+      },
+      {
+        "engine": "glide",
+        "host": "electron",
+        "reads": [
+          {
+            "doc": [],
+            "query": [],
+            "chat": [],
+            "block": [],
+            "preview": [],
+            "send": false,
+            "address": false,
+            "tabs": false,
+            "password_marker": false
+          },
+          {
+            "doc": [
+              "link"
+            ],
+            "query": [
+              "field"
+            ],
+            "chat": [
+              "field"
+            ],
+            "block": [
+              "control"
+            ],
+            "preview": [
+              "button"
+            ],
+            "send": true,
+            "address": false,
+            "tabs": false,
+            "password_marker": false
+          },
+          {
+            "doc": [
+              "link"
+            ],
+            "query": [
+              "field"
+            ],
+            "chat": [
+              "field"
+            ],
+            "block": [
+              "control"
+            ],
+            "preview": [
+              "button"
+            ],
+            "send": true,
+            "address": false,
+            "tabs": false,
+            "password_marker": false
+          },
+          {
+            "doc": [
+              "link"
+            ],
+            "query": [
+              "field"
+            ],
+            "chat": [
+              "field"
+            ],
+            "block": [
+              "control"
+            ],
+            "preview": [
+              "button"
+            ],
+            "send": true,
+            "address": false,
+            "tabs": false,
+            "password_marker": false
+          }
+        ]
+      },
+      {
+        "engine": "stable",
+        "host": "electron",
+        "observed": [
+          "link=true send=true",
+          "query role=field result=ax-value",
+          "chat role=field result=ax-value",
+          "block matches=0",
+          "preview role=button result=ax-press"
+        ],
+        "exit": 0,
+        "page_confirmation": "Yv-Y"
+      },
+      {
+        "engine": "jump",
+        "host": "electron",
+        "observed": [
+          "link=true send=true",
+          "query role=field result=ax-value",
+          "chat role=field result=ax-value",
+          "block matches=0",
+          "preview role=button result=ax-press"
+        ],
+        "exit": 0,
+        "page_confirmation": "Yv-Y"
+      },
+      {
+        "engine": "freefall",
+        "host": "electron",
+        "observed": [
+          "link=true send=true",
+          "query role=field result=ax-value",
+          "chat role=field result=ax-value",
+          "block matches=0",
+          "preview role=button result=ax-press"
+        ],
+        "exit": 0,
+        "page_confirmation": "Yv-Y"
+      },
+      {
+        "host": "chrome",
+        "version": "159.0.8154.112",
+        "engine": "playwright",
+        "page_confirmation": "YYYY"
+      },
+      {
+        "host": "edge",
+        "version": "159.0.4402.55",
+        "engine": "playwright",
+        "page_confirmation": "YYYY"
+      }
+    ],
+    "edge_repeat": [
+      {
+        "engine": "freefall",
+        "host": "edge",
+        "observed": [
+          "link=true send=true",
+          "query role=field result=ax-value",
+          "chat role=field result=ax-value",
+          "block matches=0",
+          "preview role=button result=ax-press"
+        ],
+        "exit": 0,
+        "page_confirmation": "Yv-Y"
+      }
+    ]
+  }
+}

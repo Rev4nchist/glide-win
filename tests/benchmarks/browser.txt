@@ -1,0 +1,14 @@
+<screen time="12:00:00">
+app: Safari  window: "Start Page"
+canvas: 1280x800  cursor: 640,400
+menu: #1 Safari  #2 File  #3 Edit  #4 View  #5 History  #6 Bookmarks  #7 Window  #8 Help
+elements:
+#9 button "Back" @22,60 (disabled)
+#10 button "Forward" @50,60 (disabled)
+#11 field "Smart Search Field" @640,60 520x28 (focused)
+#12 button "New Tab" @1250,60
+#13 heading "Favorites" @200,180
+#14 link "Apple" @180,240
+#15 link "Wikipedia" @300,240
+running apps: Safari, Finder, Notes, Mail
+</screen>
